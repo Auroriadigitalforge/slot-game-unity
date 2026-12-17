@@ -3,6 +3,12 @@
 
 A 2D slot machine game built with Unity `6000.5.1f1` and URP. It features three animated reels, four weighted symbols, a balance system, adjustable bets, win streak bonuses, free spins, sound effects, and a responsive WebGL build.
 
+## Play the Game
+
+**[Play Unity Slot Machine](https://auroriadigitalforge.github.io/slot-game-unity/Build/WebGL/)**
+
+Play directly in your browser. For the best experience, use a mobile device in portrait orientation.
+
 ## Game Overview
 
 - Spin three reels and win when all three land on the same symbol.
@@ -11,6 +17,16 @@ A 2D slot machine game built with Unity `6000.5.1f1` and URP. It features three 
 - If your balance drops below the minimum bet, a refill prompt lets you continue playing.
 - Open the paytable to review symbol multipliers.
 - Sound effects can be muted using the in-game sound control.
+
+## Gameplay Platform
+
+- **Primary Platform:** Mobile browsers.
+- **Orientation:** Portrait mode.
+- **Secondary Platform:** Desktop browsers (gameplay may require browser zoom or a narrower window).
+- **Build:** Unity WebGL.
+
+The game is primarily designed for mobile screens and portrait orientation. Desktop browsers are supported, but the layout is optimized for mobile-sized viewports and may not scale perfectly to wider laptop screens.
+
 
 ## Controls
 
