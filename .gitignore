@@ -17,6 +17,9 @@
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
+# Unity recovery scenes are local crash-recovery data, not project assets
+/Assets/_Recovery/
+/Assets/_Recovery.meta
 # Keep /Build/WebGL tracked in Git per submission requirements; ignore other build outputs
 /[Bb]uilds/
 /[Bb]uild/*
